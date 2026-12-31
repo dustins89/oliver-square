@@ -876,23 +876,24 @@
 
   <script>
     const VACANCIES = [
-      { unit: "Unit 108", size: "3,300 sq ft", type: "Office", description: "Spacious office suite in the main plaza building. Ideal for professional services, medical, or corporate use.", available: "Available May 2026" },
+      { unit: "Units 101 & 102", size: "Approx. 2,400 sq ft", type: "Retail or office", rent: "$12/sq ft per year, modified NNN", description: "Double storefront in the main plaza building, most recently a salon.", available: "Available" },
+      { unit: "Unit 105", size: "Approx. 9,000 sq ft", type: "Restaurant or large retail", rent: "$7.50/sq ft per year, modified NNN", description: "The largest open space in the plaza, most recently a bar and grill.", available: "Available" },
+      { unit: "Unit 108", size: "Approx. 3,300 sq ft", type: "Office", rent: "$12/sq ft per year, modified NNN", description: "Spacious office suite in the main plaza building. Ideal for professional services, medical, or corporate use.", available: "Available" },
+      { unit: "Units 113–115", size: "Approx. 3,100 sq ft", type: "Office or retail", rent: "$12/sq ft per year, modified NNN", description: "Combined suite, most recently offices. Can be divided for a smaller tenant.", available: "Available" },
+      { unit: "Unit 119", size: "Approx. 1,200 sq ft", type: "Office or retail", rent: "$12/sq ft per year, modified NNN", description: "Single storefront suite, most recently a health services office.", available: "Available" },
+      { unit: "Unit 120", size: "Approx. 2,400 sq ft", type: "Office or retail", rent: "$12/sq ft per year, modified NNN", description: "Main plaza suite, most recently a child services office.", available: "Available" },
     ];
 
     const TENANTS = [
-      { name: "Turning Heads Beauty Lounge", category: "Salon", unit: "Unit 101" },
       { name: "Adelphoi Village", category: "Social Services", unit: "Unit 103" },
-      { name: "Shindigz Bar & Grill", category: "Restaurant", unit: "Unit 105" },
       { name: "Spunky Monkey Fun Center", category: "Family Entertainment", unit: "Unit 106" },
       { name: "Christian Studio of Dance", category: "Dance Studio", unit: "Unit 107" },
       { name: "Marc C's Diner", category: "Restaurant", unit: "Unit 109" },
       { name: "Shear Perfection Salon", category: "Salon", unit: "Unit 111" },
       { name: "Lilly Spa", category: "Spa", unit: "Unit 112" },
-      { name: "Pathways Human Services of Pennsylvania", category: "Social Services", unit: "Unit 113" },
+      { name: "Pathways Human Services of Pennsylvania", category: "Social Services", unit: "Unit 116" },
       { name: "Viviana's New York Pizza", category: "Restaurant", unit: "Unit 117" },
       { name: "The Todd Lorenzi Insurance Agency, LLC", category: "Insurance", unit: "Unit 118" },
-      { name: "The Sto-Rox Neighborhood Health Council", category: "Healthcare", unit: "Unit 119" },
-      { name: "A Child's Place", category: "Child Services", unit: "Unit 120" },
       { name: "Weaver Auto Sales", category: "Auto Sales", unit: "672 Pgh St" },
     ];
 
@@ -912,6 +913,7 @@
             <span>•</span>
             <span>${v.type}</span>
           </div>
+          <p class="text-sm text-stone-800 mb-3"><strong>${v.rent}</strong></p>
           <p class="text-stone-700 mb-4">${v.description}</p>
           <a href="#contact" class="inline-block text-sm font-medium text-green-800 hover:text-green-900">
             Inquire about this space →
